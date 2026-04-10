@@ -1,0 +1,16 @@
+# Flutter App Images
+
+Place your image assets here:
+- logo.png
+- logo_dark.png
+- hero_background.png
+- onboarding illustrations
+- placeholder images
+- success/error illustrations
+
+Supported formats: PNG, JPG, WebP, GIF
+
+Usage in code:
+```dart
+Image.asset('assets/images/logo.png')
+```

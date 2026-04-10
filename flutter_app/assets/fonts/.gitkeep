@@ -1,0 +1,27 @@
+# Flutter App Fonts
+
+Place your font files here:
+- Inter-Regular.ttf (400)
+- Inter-Medium.ttf (500)
+- Inter-SemiBold.ttf (600)
+- Inter-Bold.ttf (700)
+
+Download Inter font from:
+https://fonts.google.com/specimen/Inter
+
+These fonts are already configured in pubspec.yaml.
+
+Usage in code:
+```dart
+TextStyle(
+  fontFamily: 'Inter',
+  fontWeight: FontWeight.w600,
+)
+```
+
+Or use the app's text styles:
+```dart
+import 'package:smartsign_smartbuy/theme/app_text_styles.dart';
+
+Text('Hello', style: AppTextStyles.heading1)
+```

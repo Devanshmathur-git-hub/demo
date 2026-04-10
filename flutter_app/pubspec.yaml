@@ -1,0 +1,73 @@
+name: smartsign_smartbuy
+description: SmartSign & SmartBuy - Your Smart Car Buying Guide
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core UI
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Navigation
+  go_router: ^13.0.0
+  
+  # Forms & Validation
+  flutter_form_builder: ^9.2.0
+  form_builder_validators: ^9.1.0
+  
+  # Camera & Scanning
+  camera: ^0.10.5+9
+  image_picker: ^1.0.7
+  google_mlkit_text_recognition: ^0.15.0
+  
+  # File Handling
+  file_picker: ^11.0.2
+  path_provider: ^2.1.2
+  
+  # HTTP & API
+  dio: ^5.4.0
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # External links (Stripe checkout)
+  url_launcher: ^6.3.2
+  webview_flutter: ^4.13.0
+
+  # Permissions
+  permission_handler: ^12.0.1
+  
+  # UI Components
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+  
+  # Icons
+  lucide_icons: ^0.255.0
+
+  # Sharing
+  share_plus: ^11.0.0
+
+dependency_overrides:
+  intl: 0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
