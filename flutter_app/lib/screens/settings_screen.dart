@@ -207,11 +207,24 @@ class SettingsScreen extends StatelessWidget {
                 // User still completes the flow on the web endpoint.
                 // After completion, they can close the WebView.
                 if (!context.mounted) return;
-                Navigator.of(context).push(
+                // Use root navigator so WebView sits above the shell and pops reliably.
+                Navigator.of(context, rootNavigator: true).push(
                   MaterialPageRoute(
                     builder: (_) => CheckoutWebViewScreen(
                       checkoutUrl: uri.toString(),
                       title: 'Delete Account',
+                      popOnSuccess: true,
+                      successSubstrings: const [
+                        'success',
+                        'confirmed',
+                        'deleted',
+                        'complete',
+                        'thank',
+                        'removed',
+                        'account-deleted',
+                      ],
+                      onSuccess: () => appState.logoutToLogin(),
+                      onDeleteAccountWebAction: () => appState.logoutToLogin(),
                       onCancel: () {},
                     ),
                   ),

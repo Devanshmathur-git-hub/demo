@@ -371,6 +371,27 @@ class AppState extends ChangeNotifier {
       p.remove('auth_user_id');
       p.remove('auth_user_name');
       p.remove('auth_user_email');
+      p.remove(_kAvatarUrlPref);
+    });
+    notifyListeners();
+  }
+
+  /// Clears session and shows the login (auth) screen — e.g. after account deletion.
+  void logoutToLogin() {
+    _isLoggedIn = false;
+    _user = null;
+    _token = null;
+    _userId = null;
+    _authError = null;
+    _screenHistory.clear();
+    _screenHistory.add(AppScreen.auth);
+    _currentScreen = AppScreen.auth;
+    SharedPreferences.getInstance().then((p) {
+      p.remove('auth_token');
+      p.remove('auth_user_id');
+      p.remove('auth_user_name');
+      p.remove('auth_user_email');
+      p.remove(_kAvatarUrlPref);
     });
     notifyListeners();
   }
